@@ -1,0 +1,38 @@
+﻿@model IEnumerable<Student> 
+@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+<form asp-action="Index" method="post"  enctype="multipart/form-data">
+    <input type="file" name="excelFile" class="custom-file" />
+    <br/>
+    <input type="submit" value="ارسال" class="btn btn-success"/>
+</form>
+
+@if (Model != null)
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <td>Studend ID</td>
+                <td>Name</td>
+                <td>Grade</td>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var student in Model)
+            {
+                <tr>
+                    <td>@student.StudentId</td>
+                    <td>@student.Name</td>
+                    <td>@student.Grade</td>
+                </tr>
+            })
+        </tbody>
+    </table>
+}

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Y+MLwyBuNK8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Parsa\\Desktop\\Projects\\ImportExcelData\\ImportExcelData\\ImportExcelData\\ImportExcelData.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Parsa\\.nuget\\packages\\exceldatareader\\3.7.0\\exceldatareader.3.7.0.nupkg.sha512",
+    "C:\\Users\\Parsa\\.nuget\\packages\\system.text.encoding.codepages\\9.0.8\\system.text.encoding.codepages.9.0.8.nupkg.sha512"
+  ],
+  "logs": []
+}
